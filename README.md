@@ -1,3 +1,7 @@
+> **本仓库是 [OtterHub（yunzhongying2003/drive）](https://github.com/yunzhongying2003/drive) 的大文件流式后端。**
+> OtterHub 收录存储频道中大于 20MB 的文件后，通过本服务（MTProto）以支持 Range 的流式方式播放、下载，并通过 `STREAM_SECRET` 签名链接对接。
+> 部署、迁移和对接说明见 [DEPLOY.zh.md](DEPLOY.zh.md)。下文为上游 TG-FileStreamBot 的原始说明。
+
 <h1 align="center">Telegram File Stream Bot</h1>
 <p align="center">
   </a>
