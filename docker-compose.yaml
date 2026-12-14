@@ -1,0 +1,15 @@
+name: fsb
+
+services:
+  fsb:
+    # 换成你自己仓库的镜像地址（小写）
+    image: ghcr.io/yunzhongying2003/fsb:latest
+    container_name: fsb
+    restart: unless-stopped
+    env_file:
+      - path: ./fsb.env
+        required: true
+    volumes:
+      - ./data:/data
+    ports:
+      - "${PORT:-8080}:${PORT:-8080}"
